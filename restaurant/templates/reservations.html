@@ -1,0 +1,17 @@
+<h1>All Reservations</h1>
+
+<pre id="data"></pre>
+
+<script>
+
+fetch("/bookings/")
+
+.then(res => res.json())
+
+.then(data => {
+
+document.getElementById("data").innerText = JSON.stringify(data,null,2)
+
+})
+
+</script>

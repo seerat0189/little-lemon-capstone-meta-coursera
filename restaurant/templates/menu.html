@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Menu</h1>
+
+{% for item in menu %}
+
+<div class="menu-item">
+
+<a href="{% url 'menu_item' item.id %}">
+{{ item.name }}
+</a>
+
+<div class="price">
+${{ item.price }}
+</div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

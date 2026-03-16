@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Make a reservation</h1>
+
+<form id="booking-form">
+
+<label>Name</label><br>
+<input type="text" id="name" required><br><br>
+
+<label>Reservation date</label><br>
+<input type="date" id="date" value="{{today}}" required><br><br>
+
+<label>Reservation time</label><br>
+
+<select id="slot">
+
+<option value="10">10 AM</option>
+<option value="11">11 AM</option>
+<option value="12">12 PM</option>
+<option value="13">1 PM</option>
+<option value="14">2 PM</option>
+<option value="15">3 PM</option>
+<option value="16">4 PM</option>
+<option value="17">5 PM</option>
+<option value="18">6 PM</option>
+<option value="19">7 PM</option>
+<option value="20">8 PM</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Reserve</button>
+
+</form>
+
+<h2>Current Bookings</h2>
+
+<div id="bookings"></div>
+
+<script src="/static/js/booking.js"></script>
+
+{% endblock %}

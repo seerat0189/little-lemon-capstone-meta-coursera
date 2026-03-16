@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Menu item</h1>
+
+<div class="menu-detail">
+
+<div class="menu-text">
+
+<h2>{{ item.name }}</h2>
+
+<p>{{ item.description }}</p>
+
+<p><b>Price:</b> ${{ item.price }}</p>
+
+</div>
+
+<div>
+<img src="{{ item.image.url }}" class="menu-image">
+</div>
+
+</div>
+
+{% endblock %}
